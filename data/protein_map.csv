@@ -1,0 +1,733 @@
+pdb,origin,atlas_name,protein,recovery_percent
+10IJ,atlas,Microtubule-associated protein tau,Tau,33.6400
+10IK,atlas,Microtubule-associated protein tau,Tau,32.8000
+10KR,atlas,Tau Filament,Tau,41.4100
+10XU,atlas,Alpha-synuclein,Alpha-synuclein,46.4100
+12GB,converted,Type IIIb beta-amyloid 40 Filament,Amyloid-beta,20.8100
+21FB,atlas,Amyloid-beta protein 42,Amyloid-beta,41.4200
+22JY,atlas,Microtubule-associated protein tau,Tau,43.1400
+2BEG,atlas,Amyloid beta A4 protein,Amyloid-beta,18.4600
+2E8D,atlas,Beta-2-microglobulin,Beta-2-microglobulin,12.5000
+2LMN,atlas,Beta-amyloid protein 40,Amyloid-beta,16.6700
+2LMO,atlas,Beta-amyloid protein 40,Amyloid-beta,20.0500
+2LMP,atlas,Beta-amyloid protein 40,Amyloid-beta,20.8300
+2LMQ,atlas,Beta-amyloid protein 40,Amyloid-beta,17.5300
+2LNQ,atlas,P3(40),Amyloid-beta,27.4000
+2M4J,atlas,Amyloid beta A4 protein,Amyloid-beta,21.6700
+2MPZ,atlas,Amyloid beta A4 protein,Amyloid-beta,42.5900
+2MVX,atlas,Amyloid beta A4 protein,Amyloid-beta,12.5600
+2MXU,atlas,Amyloid beta A4 protein,Amyloid-beta,35.1600
+2N0A,atlas,Alpha-synuclein,Alpha-synuclein,21.7100
+2NAO,atlas,Beta-amyloid protein 42,Amyloid-beta,17.4600
+2NNT,atlas,Transcription elongation regulator 1,Transcription elongation regulator 1,9.6800
+2RNM,atlas,Small s protein,Small s protein,18.2300
+5KK3,atlas,Beta-amyloid protein 42,Amyloid-beta,23.9600
+5O3L,atlas,Microtubule-associated protein tau,Tau,39.4500
+5O3O,atlas,Microtubule-associated protein tau,Tau,48.9000
+5O3T,atlas,Microtubule-associated protein tau,Tau,44.2500
+5OQV,atlas,Amyloid beta A4 protein,Amyloid-beta,20.9000
+5V7Z,atlas,PRO-LEU-VAL-ASN-ILE-TYR-ASN-CYS-SER-GLY-,PRO-LEU-VAL-ASN-ILE-TYR-ASN-CYS-SER-GLY-,29.5500
+5W3N,atlas,RNA-binding protein FUS,FUS,18.0300
+6A6B,atlas,Alpha-synuclein,Alpha-synuclein,50.9300
+6CU7,atlas,Alpha-synuclein,Alpha-synuclein,44.1700
+6CU8,atlas,Alpha-synuclein,Alpha-synuclein,39.5100
+6DSO,atlas,Serum amyloid A-2 protein,Serum amyloid A,39.9800
+6GK3,atlas,Beta-2-microglobulin,Beta-2-microglobulin,23.4400
+6GX5,atlas,Microtubule-associated protein tau,Tau,36.1700
+6H6B,atlas,Alpha-synuclein,Alpha-synuclein,39.8300
+6HRE,atlas,Microtubule-associated protein tau,Tau,41.5600
+6HRF,atlas,Microtubule-associated protein tau,Tau,32.0300
+6HUD,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,21.0400
+6IC3,atlas,"lambda 1 light chain fragment, residues ","lambda 1 light chain fragment, residues ",25.2700
+6L1T,atlas,Alpha-synuclein,Alpha-synuclein,37.3700
+6L1U,atlas,Alpha-synuclein,Alpha-synuclein,33.8700
+6L4S,atlas,Alpha-synuclein,Alpha-synuclein,42.4200
+6LNI,atlas,Major prion protein,Prion protein,21.0000
+6LRQ,atlas,Alpha-synuclein,Alpha-synuclein,32.2800
+6MST,atlas,Serum amyloid A-1 protein,Serum amyloid A,44.1400
+6N37,atlas,TAR DNA-binding protein 43,TDP-43,26.3900
+6N3A,atlas,TAR DNA-binding protein 43,TDP-43,37.3300
+6N3B,atlas,TAR DNA-binding protein 43,TDP-43,31.9500
+6N3C,atlas,TAR DNA-binding protein 43,TDP-43,66.7200
+6NWP,atlas,Microtubule-associated protein tau,Tau,47.1100
+6NWQ,atlas,Microtubule-associated protein tau,Tau,44.8900
+6NZN,atlas,Glucagon,Glucagon,7.7600
+6OSJ,atlas,Alpha-synuclein,Alpha-synuclein,41.6400
+6OSL,atlas,Alpha-synuclein,Alpha-synuclein,40.0000
+6OSM,atlas,Alpha-synuclein,Alpha-synuclein,48.3300
+6PEO,atlas,Alpha-synuclein,Alpha-synuclein,37.1900
+6PES,atlas,Alpha-synuclein,Alpha-synuclein,44.0700
+6QJH,atlas,Microtubule-associated protein tau,Tau,26.5500
+6QJM,atlas,Microtubule-associated protein tau,Tau,24.3200
+6QJP,atlas,Microtubule-associated protein tau,Tau,20.0000
+6QJQ,atlas,Microtubule-associated protein tau,Tau,37.6500
+6R4R,atlas,Phosphatidylinositol 3-kinase regulatory,Phosphatidylinositol 3-kinase regulatory,23.9300
+6RT0,atlas,Alpha-synuclein,Alpha-synuclein,51.0200
+6RTB,atlas,Alpha-synuclein,Alpha-synuclein,36.3400
+6SDZ,atlas,Transthyretin,Transthyretin,34.0900
+6SHS,atlas,Amyloid-beta precursor protein,Amyloid-beta,19.3700
+6SST,atlas,Alpha-synuclein,Alpha-synuclein,46.7100
+6SSX,atlas,Alpha-synuclein,Alpha-synuclein,49.4500
+6TI5,atlas,Amyloid-beta precursor protein,Amyloid-beta,13.1200
+6TI6,atlas,Amyloid-beta precursor protein,Amyloid-beta,23.9900
+6TJO,atlas,Microtubule-associated protein tau,Tau,38.3200
+6TJX,atlas,Microtubule-associated protein tau,Tau,38.3200
+6TUB,atlas,Beta-endorphin,Beta-endorphin,19.3500
+6UFR,atlas,Alpha-synuclein,Alpha-synuclein,43.3300
+6UUR,atlas,Major prion protein,Prion protein,57.2500
+6VPS,atlas,Translational regulator orb2,Translational regulator orb2,23.6600
+6VW2,atlas,Islet amyloid polypeptide (SUMO-tagged),Islet amyloid polypeptide,30.0000
+6W0O,atlas,Amyloid-beta precursor protein,Amyloid-beta,40.8600
+6WQK,atlas,"MCherry fluorescent protein,Heterogeneou","MCherry fluorescent protein,Heterogeneou",65.6100
+6XFM,atlas,RNA-binding protein FUS,FUS,44.8700
+6XYO,atlas,Alpha-synuclein,Alpha-synuclein,50.0000
+6XYP,atlas,Alpha-synuclein,Alpha-synuclein,43.8600
+6XYQ,atlas,Alpha-synuclein,Alpha-synuclein,44.8300
+6Y1A,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,28.0000
+6Z1I,atlas,"lambda 3 light chain fragment, residues ","lambda 3 light chain fragment, residues ",31.4800
+6Z1O,atlas,lambda 3 immunoglobulin light chain frag,Immunoglobulin light chain,31.2700
+6ZCF,atlas,Serum amyloid A-2 protein,Serum amyloid A,40.7700
+6ZCG,atlas,Serum amyloid A-2 protein,Serum amyloid A,38.2900
+6ZCH,atlas,Serum amyloid A-2 protein,Serum amyloid A,36.1500
+6ZRF,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,22.9200
+6ZRQ,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,32.5800
+6ZRR,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,28.2800
+7BX7,atlas,Heterogeneous nuclear ribonucleoprotein ,hnRNP,52.9600
+7C1D,atlas,Alpha-synuclein,Alpha-synuclein,41.5000
+7DA4,atlas,Receptor-interacting serine/threonine-pr,RIPK,16.6700
+7DAC,atlas,Receptor-interacting serine/threonine-pr,RIPK,20.0000
+7DWV,atlas,Major prion protein,Prion protein,9.3000
+7E0F,atlas,Alpha-synuclein,Alpha-synuclein,45.9200
+7F29,atlas,Amyloid-beta A4 protein,Amyloid-beta,43.2400
+7KWZ,atlas,Isoform 2 of TAR DNA-binding protein 43,TDP-43,51.0800
+7L7H,atlas,Alpha-synuclein,Alpha-synuclein,34.3800
+7LC9,atlas,Alpha-synuclein,Alpha-synuclein,33.3300
+7LNA,atlas,Major prion protein,Prion protein,34.1000
+7M61,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,33.4800
+7M62,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,24.0600
+7M64,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,39.2000
+7M65,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,22.1800
+7MKF,atlas,Isoform Tau-F of Microtubule-associated ,Tau,43.1500
+7MKG,atlas,Isoform Tau-F of Microtubule-associated ,Tau,43.0100
+7MKH,atlas,Isoform Tau-F of Microtubule-associated ,Tau,39.0700
+7NCA,atlas,Alpha-synuclein,Alpha-synuclein,36.8900
+7NCG,atlas,Alpha-synuclein,Alpha-synuclein,29.6400
+7NCH,atlas,Alpha-synuclein,Alpha-synuclein,29.4100
+7NCI,atlas,Alpha-synuclein,Alpha-synuclein,28.8000
+7NCJ,atlas,Alpha-synuclein,Alpha-synuclein,37.9800
+7NCK,atlas,Alpha-synuclein,Alpha-synuclein,40.3600
+7NRQ,atlas,Microtubule-associated protein tau,Tau,49.3500
+7NRS,atlas,Microtubule-associated protein tau,Tau,45.7100
+7NRT,atlas,Microtubule-associated protein tau,Tau,44.2900
+7NRV,atlas,Microtubule-associated protein tau,Tau,46.1000
+7NRX,atlas,Microtubule-associated protein tau,Tau,40.7800
+7NSL,atlas,Amyloid lambda1 light chain,Amyloid lambda1 light chain,32.7700
+7OB4,atlas,Transthyretin,Transthyretin,31.6800
+7OVT,atlas,Serum amyloid A-2 protein,Serum amyloid A,32.3700
+7OZG,atlas,Alpha-synuclein,Alpha-synuclein,39.8600
+7OZH,atlas,Alpha-synuclein,Alpha-synuclein,32.9300
+7P65,atlas,Microtubule-associated protein tau,Tau,41.2700
+7P66,atlas,Microtubule-associated protein tau,Tau,42.5900
+7P67,atlas,Microtubule-associated protein tau,Tau,47.5900
+7P68,atlas,Microtubule-associated protein tau,Tau,43.8900
+7P6A,atlas,Microtubule-associated protein tau,Tau,44.8100
+7P6B,atlas,Microtubule-associated protein tau,Tau,49.6300
+7P6C,atlas,Microtubule-associated protein tau,Tau,43.3300
+7P6D,atlas,Microtubule-associated protein tau,Tau,37.5700
+7P6E,atlas,Microtubule-associated protein tau,Tau,45.6200
+7PY2,atlas,TAR DNA-binding protein 43,TDP-43,54.4300
+7Q3U,atlas,TAR DNA-binding protein 43,TDP-43,35.7700
+7Q4B,atlas,Amyloid-beta precursor protein,Amyloid-beta,55.5900
+7Q4M,atlas,Amyloid-beta precursor protein,Amyloid-beta,47.4200
+7Q64,atlas,Nuclear pore complex protein Nup98,Nup98,42.4500
+7Q65,atlas,Nuclear pore complex protein Nup98,Nup98,38.3000
+7Q66,atlas,Nuclear pore complex protein Nup98,Nup98,33.7200
+7Q67,atlas,Nuclear pore complex protein Nup98,Nup98,21.7600
+7QIG,atlas,Major prion protein,Prion protein,37.3700
+7QJV,atlas,Microtubule-associated protein tau,Tau,45.4400
+7QJW,atlas,Microtubule-associated protein tau,Tau,36.8900
+7QJX,atlas,Microtubule-associated protein tau,Tau,37.5600
+7QJY,atlas,Microtubule-associated protein tau,Tau,39.5600
+7QJZ,atlas,Microtubule-associated protein tau,Tau,36.4900
+7QK1,atlas,Microtubule-associated protein tau,Tau,36.8900
+7QK2,atlas,Microtubule-associated protein tau,Tau,35.6800
+7QK3,atlas,Microtubule-associated protein tau,Tau,43.1700
+7QK5,atlas,Microtubule-associated protein tau,Tau,40.8400
+7QK6,atlas,Microtubule-associated protein tau,Tau,41.3600
+7QKF,atlas,Microtubule-associated protein tau,Tau,29.3200
+7QKG,atlas,Microtubule-associated protein tau,Tau,30.8600
+7QKH,atlas,Microtubule-associated protein tau,Tau,31.3700
+7QKI,atlas,Microtubule-associated protein tau,Tau,37.5000
+7QKJ,atlas,Microtubule-associated protein tau,Tau,39.6700
+7QKK,atlas,Microtubule-associated protein tau,Tau,36.4000
+7QKL,atlas,Microtubule-associated protein tau,Tau,51.5400
+7QKM,atlas,Microtubule-associated protein tau,Tau,40.0000
+7QKU,atlas,Microtubule-associated protein tau,Tau,38.1900
+7QKV,atlas,Microtubule-associated protein tau,Tau,36.8800
+7QKW,atlas,Microtubule-associated protein tau,Tau,42.8100
+7QKX,atlas,Microtubule-associated protein tau,Tau,41.3200
+7QKY,atlas,Microtubule-associated protein tau,Tau,38.1300
+7QL0,atlas,Microtubule-associated protein tau,Tau,43.9600
+7QL1,atlas,Microtubule-associated protein tau,Tau,42.4700
+7QL2,atlas,Microtubule-associated protein tau,Tau,46.0000
+7QL3,atlas,Microtubule-associated protein tau,Tau,28.6400
+7QL4,atlas,Microtubule-associated protein tau,Tau,42.9800
+7QV5,atlas,Uperin-3.5,Uperin-3.5,31.5800
+7QV6,atlas,Aurein-3.3,Aurein-3.3,31.3700
+7QVC,atlas,Transmembrane protein 106B,TMEM106B,28.8900
+7QVF,atlas,Transmembrane protein 106B,TMEM106B,29.6300
+7QWG,atlas,Transmembrane protein 106B,TMEM106B,22.7200
+7QWL,atlas,Transmembrane protein 106B,TMEM106B,26.4200
+7QWM,atlas,Transmembrane protein 106B,TMEM106B,31.6000
+7R4T,atlas,Microtubule-associated protein tau,Tau,39.4700
+7R5H,atlas,Microtubule-associated protein tau,Tau,44.4400
+7RL4,atlas,Major prion protein,Prion protein,44.8500
+7SAQ,atlas,Transmembrane protein 106B,TMEM106B,19.4100
+7SAR,atlas,Transmembrane protein 106B,TMEM106B,21.4800
+7SAS,atlas,Transmembrane protein 106B,TMEM106B,19.1900
+7SP1,atlas,Isoform Tau-F of Microtubule-associated ,Tau,29.0700
+7TD6,atlas,Major prion protein,Prion protein,31.4500
+7TMC,atlas,Transmembrane protein 106B,TMEM106B,20.7400
+7U0Z,atlas,Isoform Tau-E of Microtubule-associated ,Tau,39.0900
+7U10,atlas,Transmembrane protein 106B,TMEM106B,18.5200
+7U11,atlas,Transmembrane protein 106B,TMEM106B,20.4900
+7U12,atlas,Transmembrane protein 106B,TMEM106B,22.7200
+7U13,atlas,Transmembrane protein 106B,TMEM106B,22.7200
+7U14,atlas,Transmembrane protein 106B,TMEM106B,21.9800
+7U15,atlas,Transmembrane protein 106B,TMEM106B,21.7300
+7U16,atlas,Transmembrane protein 106B,TMEM106B,21.7300
+7U17,atlas,Transmembrane protein 106B,TMEM106B,21.7300
+7U18,atlas,TMEM106B protein,TMEM106B,20.9900
+7UAK,atlas,Alpha-synuclein,Alpha-synuclein,37.6300
+7UMQ,atlas,Major prion protein,Prion protein,36.1300
+7UN5,atlas,Major prion protein,Prion protein,40.3200
+7UPE,atlas,Isoform Tau-F of Microtubule-associated ,Tau,44.5900
+7UPF,atlas,Isoform Tau-F of Microtubule-associated ,Tau,43.9200
+7UPG,atlas,Isoform Tau-F of Microtubule-associated ,Tau,28.5300
+7V47,atlas,Alpha-synuclein,Alpha-synuclein,36.0700
+7V48,atlas,Alpha-synuclein,Alpha-synuclein,35.4500
+7V49,atlas,Alpha-synuclein,Alpha-synuclein,35.0000
+7V4A,atlas,Alpha-synuclein,Alpha-synuclein,37.5000
+7V4B,atlas,Alpha-synuclein,Alpha-synuclein,36.0400
+7V4C,atlas,Alpha-synuclein,Alpha-synuclein,39.7800
+7V4D,atlas,Alpha-synuclein,Alpha-synuclein,43.1000
+7VQQ,atlas,fusion protein of mCerulean and FUS LCD,fusion protein of mCerulean and FUS LCD,36.2600
+7VZF,atlas,Superoxide dismutase [Cu-Zn],SOD1,26.1700
+7WMM,atlas,Alpha-synuclein,Alpha-synuclein,44.5400
+7WNZ,atlas,Alpha-synuclein,Alpha-synuclein,39.0800
+7WO0,atlas,Alpha-synuclein,Alpha-synuclein,38.1300
+7X83,atlas,Transmembrane protein 106B,TMEM106B,25.1900
+7X84,atlas,Transmembrane protein 106B,TMEM106B,17.7800
+7XJX,atlas,Alpha-synuclein,Alpha-synuclein,41.5300
+7XM8,atlas,Glucagon,Glucagon,12.8500
+7XO0,atlas,Alpha-synuclein,Alpha-synuclein,43.5500
+7XO1,atlas,Alpha-synuclein,Alpha-synuclein,35.4800
+7XO2,atlas,Alpha-synuclein,Alpha-synuclein,36.2900
+7XO3,atlas,Alpha-synuclein,Alpha-synuclein,43.6500
+7YAT,atlas,Major prion protein,Prion protein,56.6700
+7YK2,atlas,Alpha-synuclein,Alpha-synuclein,46.0300
+7YK8,atlas,Alpha-synuclein,Alpha-synuclein,41.1100
+7YKW,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,20.5600
+7YL0,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,9.1100
+7YL3,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,20.8300
+7YL7,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,23.5900
+7YMN,atlas,Isoform Tau-D of Microtubule-associated ,Tau,40.1300
+7YNF,atlas,Alpha-synuclein,Alpha-synuclein,44.4400
+7YNG,atlas,Alpha-synuclein,Alpha-synuclein,39.1500
+7YNL,atlas,Alpha-synuclein,Alpha-synuclein,49.1400
+7YNM,atlas,Alpha-synuclein,Alpha-synuclein,44.8800
+7YNN,atlas,Alpha-synuclein,Alpha-synuclein,44.8800
+7YNO,atlas,Alpha-synuclein,Alpha-synuclein,48.3600
+7YNP,atlas,Alpha-synuclein,Alpha-synuclein,51.3700
+7YNQ,atlas,Alpha-synuclein,Alpha-synuclein,48.3600
+7YNR,atlas,Alpha-synuclein,Alpha-synuclein,55.1900
+7YNS,atlas,Alpha-synuclein,Alpha-synuclein,50.5500
+7YNT,atlas,Alpha-synuclein,Alpha-synuclein,41.0900
+7YPG,atlas,Isoform Tau-E of Microtubule-associated ,Tau,38.7000
+7Z40,atlas,?,Transthyretin,30.9800
+7ZH7,atlas,Serum amyloid A protein,Serum amyloid A,26.5800
+7ZIR,atlas,Heterogeneous nuclear ribonucleoprotein ,hnRNP,32.1600
+7ZJ2,atlas,Isoform A1-A of Heterogeneous nuclear ri,Isoform A1-A of Heterogeneous nuclear ri,43.3300
+7ZKY,atlas,Amyloid protein A,Amyloid protein A,22.1200
+8A00,atlas,Major prion protein,Prion protein,37.2500
+8A4L,atlas,Alpha-synuclein,Alpha-synuclein,49.7800
+8A7O,atlas,Beta-2-microglobulin form pI 5.3,Beta-2-microglobulin,34.2800
+8A7P,atlas,Beta-2-microglobulin form pI 5.3,Beta-2-microglobulin,29.5000
+8A7Q,atlas,Beta-2-microglobulin,Beta-2-microglobulin,37.1100
+8A7T,atlas,Beta-2-microglobulin,Beta-2-microglobulin,34.2300
+8ADE,atlas,Transthyretin,Transthyretin,26.7100
+8ADS,atlas,Alpha-synuclein,Alpha-synuclein,49.0700
+8ADU,atlas,Alpha-synuclein,Alpha-synuclein,39.6000
+8ADV,atlas,Alpha-synuclein,Alpha-synuclein,46.0600
+8ADW,atlas,Alpha-synuclein,Alpha-synuclein,44.1400
+8AEX,atlas,Alpha-synuclein,Alpha-synuclein,41.9100
+8AWT,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,41.1500
+8AZ0,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,46.7900
+8AZ1,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,53.6000
+8AZ2,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,44.5600
+8AZ3,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,30.0000
+8AZ4,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,44.2900
+8AZ5,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,34.0700
+8AZ6,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,36.9600
+8AZ7,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,40.7400
+8BFA,atlas,Amyloid-beta precursor protein,Amyloid-beta,37.1100
+8BFB,atlas,Amyloid-beta precursor protein,Amyloid-beta,38.9500
+8BG0,atlas,Amyloid-beta precursor protein,Amyloid-beta,31.2500
+8BGS,atlas,Microtubule-associated protein tau,Tau,39.2400
+8BGV,atlas,Microtubule-associated protein tau,Tau,45.6400
+8BYN,atlas,Microtubule-associated protein tau,Tau,43.1100
+8C50,atlas,Curlin associated repeat-containing prot,Curlin associated repeat-containing prot,37.7500
+8CAQ,atlas,Microtubule-associated protein tau,Tau,38.9300
+8CAX,atlas,Microtubule-associated protein tau,Tau,35.7800
+8CG3,atlas,TAR DNA-binding protein 43,TDP-43,49.6600
+8CGG,atlas,TAR DNA-binding protein 43,TDP-43,44.7500
+8CGH,atlas,TAR DNA-binding protein 43,TDP-43,41.7500
+8CI8,atlas,Nuclear pore complex protein Nup98,Nup98,46.8000
+8CPE,atlas,Immunoglobulin lambda light chain,Immunoglobulin lambda light chain,27.5300
+8CYR,atlas,Alpha-synuclein,Alpha-synuclein,36.8100
+8CYS,atlas,Alpha-synuclein,Alpha-synuclein,40.6700
+8CYT,atlas,Alpha-synuclein,Alpha-synuclein,47.5200
+8CYV,atlas,Alpha-synuclein,Alpha-synuclein,40.2800
+8CYW,atlas,Alpha-synuclein,Alpha-synuclein,40.1800
+8CYX,atlas,Alpha-synuclein,Alpha-synuclein,48.7700
+8CYY,atlas,Alpha-synuclein,Alpha-synuclein,38.1900
+8CZ0,atlas,Alpha-synuclein,Alpha-synuclein,45.8300
+8CZ1,atlas,Alpha-synuclein,Alpha-synuclein,40.0500
+8CZ2,atlas,Alpha-synuclein,Alpha-synuclein,31.9400
+8CZ3,atlas,Alpha-synuclein,Alpha-synuclein,44.1000
+8CZ6,atlas,Alpha-synuclein,Alpha-synuclein,37.4000
+8DJA,atlas,Major prion protein,Prion protein,37.0600
+8DU2,atlas,Heterogeneous nuclear ribonucleoproteins,hnRNP,51.3000
+8DUW,atlas,Heterogeneous nuclear ribonucleoproteins,hnRNP,53.1500
+8E7D,atlas,Transthyretin,Transthyretin,41.5600
+8E7E,atlas,Transthyretin,Transthyretin,36.3000
+8E7H,atlas,Transthyretin,Transthyretin,41.1100
+8E7I,atlas,Transthyretin protein,Transthyretin,24.7200
+8E7J,atlas,Transthyretin,Transthyretin,33.2500
+8EC7,atlas,Heterogeneous nuclear ribonucleoproteins,hnRNP,50.2500
+8EFU,atlas,Major prion protein,Prion protein,25.5600
+8ENQ,atlas,Major curlin subunit,Major curlin subunit,41.8300
+8EZD,atlas,Beta-amyloid protein 42,Amyloid-beta,30.6500
+8EZE,atlas,Beta-amyloid protein 42,Amyloid-beta,26.1900
+8F9K,atlas,Transmembrane protein 106B,TMEM106B,18.8900
+8FF2,atlas,Amyloid-beta precursor protein,Amyloid-beta,30.2600
+8FF3,atlas,Amyloid-beta precursor protein,Amyloid-beta,46.0000
+8FNZ,atlas,"Microtubule-associated protein tau, acet",Tau,28.9200
+8FPT,atlas,Alpha-synuclein,Alpha-synuclein,28.1100
+8G2V,atlas,Leukocyte cell-derived chemotaxin-2,Leukocyte cell-derived chemotaxin-2,49.5200
+8G54,atlas,Microtubule-associated protein tau,Tau,10.0000
+8G55,atlas,Microtubule-associated protein tau,Tau,20.3200
+8G58,atlas,Microtubule-associated protein tau,Tau,20.9500
+8G9R,atlas,Transthyretin,Transthyretin,36.0400
+8GBR,atlas,Transthyretin,Transthyretin,42.8000
+8GF7,atlas,Alpha-synuclein,Alpha-synuclein,33.1500
+8H03,atlas,Alpha-synuclein,Alpha-synuclein,42.3500
+8H04,atlas,Alpha-synuclein,Alpha-synuclein,38.8900
+8H05,atlas,Alpha-synuclein,Alpha-synuclein,36.6700
+8HIA,atlas,Transforming growth factor-beta-induced ,Transforming growth factor-beta-induced ,33.8600
+8HZB,atlas,Alpha-synuclein,Alpha-synuclein,38.8900
+8HZC,atlas,Alpha-synuclein,Alpha-synuclein,42.4400
+8HZS,atlas,Alpha-synuclein,Alpha-synuclein,43.1000
+8IB0,atlas,Receptor-interacting serine/threonine-pr,RIPK,40.8300
+8IHU,atlas,Superoxide dismutase [Cu-Zn],SOD1,25.0000
+8IHV,atlas,Superoxide dismutase [Cu-Zn],SOD1,32.8500
+8IK7,atlas,GLY-PHE-GLY-GLY-ASN-ASP-ASN-PHE-GLY,GLY-PHE-GLY-GLY-ASN-ASP-ASN-PHE-GLY,24.0700
+8J47,atlas,E22G Amyloid-beta,Amyloid-beta,34.4800
+8J7N,atlas,Transmembrane protein 106B,TMEM106B,26.1700
+8J7P,atlas,Transmembrane protein 106B,TMEM106B,21.4800
+8KEW,atlas,P3(40),Amyloid-beta,41.1800
+8KF1,atlas,P3(40),Amyloid-beta,43.8700
+8KF3,atlas,Amyloid-beta precursor protein,Amyloid-beta,41.4100
+8KF4,atlas,Amyloid-beta precursor protein,Amyloid-beta,44.1200
+8KF5,atlas,Amyloid-beta precursor protein,Amyloid-beta,45.1000
+8KF6,atlas,P3(40),Amyloid-beta,36.3600
+8OL2,atlas,Amyloid-beta protein 42,Amyloid-beta,41.6100
+8OL3,atlas,Amyloid-beta protein 42,Amyloid-beta,40.9100
+8OL5,atlas,Amyloid-beta protein 42,Amyloid-beta,42.9000
+8OL6,atlas,Amyloid-beta protein 42,Amyloid-beta,31.2900
+8OL7,atlas,Amyloid-beta protein 42,Amyloid-beta,42.1900
+8OLG,atlas,Amyloid-beta protein 42,Amyloid-beta,30.7700
+8OLN,atlas,Amyloid-beta protein 42,Amyloid-beta,21.6700
+8OLO,atlas,Amyloid-beta protein 42,Amyloid-beta,39.3500
+8OLQ,atlas,Amyloid-beta protein 42,Amyloid-beta,18.7500
+8ONS,atlas,TATA-binding protein-associated factor 2,TAF15,39.3500
+8OQ5,atlas,Apolipoprotein A-II,Apolipoprotein A-II,26.4700
+8OQI,atlas,Alpha-synuclein,Alpha-synuclein,32.6800
+8ORE,atlas,Microtubule-associated protein tau,Tau,41.1300
+8ORF,atlas,Microtubule-associated protein tau,Tau,37.6200
+8ORG,atlas,Microtubule-associated protein tau,Tau,39.9200
+8OT1,atlas,Amyloid-beta A4 protein,Amyloid-beta,29.7600
+8OT3,atlas,Amyloid-beta A4 protein,Amyloid-beta,39.2900
+8OT4,atlas,Amyloid-beta A4 protein,Amyloid-beta,33.7800
+8OT6,atlas,Microtubule-associated protein tau,Tau,42.9300
+8OT9,atlas,Microtubule-associated protein tau,Tau,40.0000
+8OTC,atlas,Microtubule-associated protein tau,Tau,38.6700
+8OTD,atlas,Transmembrane protein 106B,TMEM106B,31.8500
+8OTE,atlas,Transmembrane protein 106B,TMEM106B,22.1300
+8OTF,atlas,Amyloid-beta precursor protein,Amyloid-beta,29.5700
+8OTG,atlas,Microtubule-associated protein tau,Tau,42.6700
+8OTH,atlas,Microtubule-associated protein tau,Tau,40.2700
+8OTI,atlas,Microtubule-associated protein tau,Tau,38.2200
+8OTJ,atlas,Microtubule-associated protein tau,Tau,36.9200
+8OVK,atlas,Amyloid-beta A4 protein,Amyloid-beta,27.5000
+8OVM,atlas,Amyloid-beta A4 protein,Amyloid-beta,30.5600
+8OWD,atlas,Amyloid-beta A4 protein,Amyloid-beta,24.5000
+8OWE,atlas,Amyloid-beta A4 protein,Amyloid-beta,21.5600
+8OWJ,atlas,Amyloid-beta A4 protein,Amyloid-beta,22.5000
+8OWK,atlas,Amyloid-beta A4 protein,Amyloid-beta,22.5000
+8PIX,atlas,Alpha-synuclein,Alpha-synuclein,42.7700
+8PJO,atlas,Alpha-synuclein,Alpha-synuclein,44.2900
+8PK2,atlas,Alpha-synuclein,Alpha-synuclein,39.4500
+8PK4,atlas,Alpha-synuclein,Alpha-synuclein,47.0500
+8PKE,atlas,Transthyretin,Transthyretin,30.8000
+8PKF,atlas,Transthyretin,Transthyretin,36.9600
+8PKG,atlas,Transthyretin,Transthyretin,36.4100
+8PPO,atlas,Microtubule-associated protein tau,Tau,49.5800
+8Q27,atlas,Isoform Tau-D of Microtubule-associated ,Tau,40.4000
+8Q2J,atlas,Isoform Tau-D of Microtubule-associated ,Tau,41.5600
+8Q2K,atlas,Isoform Tau-D of Microtubule-associated ,Tau,38.8900
+8Q2L,atlas,Isoform Tau-D of Microtubule-associated ,Tau,43.7500
+8Q7F,atlas,Isoform Tau-D of Microtubule-associated ,Tau,35.5600
+8Q7L,atlas,Isoform Tau-D of Microtubule-associated ,Tau,41.5000
+8Q7M,atlas,Isoform Tau-D of Microtubule-associated ,Tau,42.7500
+8Q7P,atlas,Isoform Tau-D of Microtubule-associated ,Tau,37.7800
+8Q7T,atlas,Isoform Tau-D of Microtubule-associated ,Tau,37.0000
+8Q88,atlas,Isoform Tau-D of Microtubule-associated ,Tau,41.8900
+8Q8C,atlas,Isoform Tau-D of Microtubule-associated ,Tau,40.3300
+8Q8D,atlas,Isoform Tau-D of Microtubule-associated ,Tau,44.5200
+8Q8E,atlas,Isoform Tau-D of Microtubule-associated ,Tau,35.4600
+8Q8F,atlas,Isoform Tau-D of Microtubule-associated ,Tau,46.7100
+8Q8L,atlas,Isoform Tau-D of Microtubule-associated ,Tau,38.2600
+8Q8M,atlas,Isoform Tau-D of Microtubule-associated ,Tau,44.3000
+8Q8R,atlas,Isoform Tau-D of Microtubule-associated ,Tau,51.1000
+8Q8S,atlas,Isoform Tau-D of Microtubule-associated ,Tau,39.9100
+8Q8U,atlas,Isoform Tau-D of Microtubule-associated ,Tau,30.0500
+8Q8V,atlas,Isoform Tau-D of Microtubule-associated ,Tau,30.6700
+8Q8W,atlas,Isoform Tau-D of Microtubule-associated ,Tau,33.3300
+8Q8X,atlas,Isoform Tau-D of Microtubule-associated ,Tau,40.4000
+8Q8Y,atlas,Isoform Tau-D of Microtubule-associated ,Tau,43.5400
+8Q8Z,atlas,Isoform Tau-D of Microtubule-associated ,Tau,37.5600
+8Q92,atlas,Microtubule-associated protein tau,Tau,30.8500
+8Q96,atlas,Isoform Tau-E of Microtubule-associated ,Tau,17.9500
+8Q97,atlas,Isoform Tau-D of Microtubule-associated ,Tau,35.6800
+8Q98,atlas,Isoform Tau-D of Microtubule-associated ,Tau,38.2200
+8Q99,atlas,Isoform Tau-D of Microtubule-associated ,Tau,32.3900
+8Q9A,atlas,Isoform Tau-D of Microtubule-associated ,Tau,42.6400
+8Q9B,atlas,Isoform Tau-D of Microtubule-associated ,Tau,39.7800
+8Q9C,atlas,Isoform Tau-D of Microtubule-associated ,Tau,34.4400
+8Q9D,atlas,Isoform Tau-D of Microtubule-associated ,Tau,39.1100
+8Q9E,atlas,Isoform Tau-D of Microtubule-associated ,Tau,31.9400
+8Q9F,atlas,Isoform Tau-D of Microtubule-associated ,Tau,42.5100
+8Q9G,atlas,Isoform Tau-D of Microtubule-associated ,Tau,40.1800
+8Q9H,atlas,Isoform Tau-D of Microtubule-associated ,Tau,39.0400
+8Q9I,atlas,Isoform Tau-D of Microtubule-associated ,Tau,39.7300
+8Q9J,atlas,Isoform Tau-D of Microtubule-associated ,Tau,41.5500
+8Q9K,atlas,Isoform Tau-D of Microtubule-associated ,Tau,37.2500
+8Q9L,atlas,Isoform Tau-D of Microtubule-associated ,Tau,43.0700
+8Q9M,atlas,Isoform Tau-D of Microtubule-associated ,Tau,43.5600
+8Q9O,atlas,Isoform Tau-D of Microtubule-associated ,Tau,40.6700
+8QCP,atlas,Isoform Tau-D of Microtubule-associated ,Tau,36.8700
+8QCR,atlas,Isoform Tau-D of Microtubule-associated ,Tau,38.7300
+8QJ1,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,29.6300
+8QJJ,atlas,Isoform Tau-D of Microtubule-associated ,Tau,34.4400
+8QPZ,atlas,Alpha-synuclein,Alpha-synuclein,45.9200
+8QUT,atlas,Lysozyme C,Lysozyme C,29.2200
+8QV8,atlas,Lysozyme C,Lysozyme C,22.7000
+8QVP,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,36.6700
+8QVQ,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,37.6800
+8QVR,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,37.3800
+8QX9,atlas,TAR DNA-binding protein 43,TDP-43,24.8100
+8QXA,atlas,TAR DNA-binding protein 43,TDP-43,32.0400
+8QXB,atlas,TAR DNA-binding protein 43,TDP-43,25.1900
+8R1S,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,27.8900
+8R3T,atlas,Microtubule-associated protein tau,Tau,27.4000
+8R47,atlas,lambda 3 immunoglobulin light chain frag,Immunoglobulin light chain,32.3300
+8R4A,atlas,Lysozyme C,Lysozyme C,29.4000
+8R4I,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,25.6000
+8RI9,atlas,Alpha-synuclein,Alpha-synuclein,49.8300
+8RM8,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,28.1500
+8RM9,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,23.2900
+8RQM,atlas,Alpha-synuclein,Alpha-synuclein,35.8300
+8RRR,atlas,Alpha-synuclein,Alpha-synuclein,45.4400
+8RVT,atlas,Insulin A chain,Insulin A chain,10.4800
+8SBD,atlas,Insulin B chain,Insulin B chain,19.8600
+8SEH,atlas,Microtubule-associated protein tau,Tau,44.9300
+8SEI,atlas,Microtubule-associated protein tau,Tau,45.7500
+8SEJ,atlas,Amyloid-beta protein 42,Amyloid-beta,40.5900
+8SEK,atlas,Type IIIb beta-amyloid 40 Filament,Amyloid-beta,32.1900
+8SEL,atlas,Amyloid-beta protein 40,Amyloid-beta,39.5900
+8SPA,atlas,Cytoplasmic polyadenylation element-bind,Cytoplasmic polyadenylation element-bind,40.0000
+8TDN,atlas,Transthyretin,Transthyretin,38.2800
+8TDO,atlas,Transthyretin,Transthyretin,33.3300
+8TEQ,atlas,TRK-fused gene protein Low Complexity Do,TRK-fused gene protein Low Complexity Do,27.2700
+8TER,atlas,TRK-fused gene protein Low Complexity Do,TRK-fused gene protein Low Complexity Do,36.2900
+8TTL,atlas,Microtubule-associated protein tau,Tau,33.3300
+8TTN,atlas,Microtubule-associated protein tau,Tau,27.7800
+8UIE,atlas,Alpha-synuclein,Alpha-synuclein,29.3000
+8UQ7,atlas,Microtubule-associated protein tau,Tau,47.5600
+8V1N,atlas,Microtubule-associated protein tau,Tau,35.9400
+8WCP,atlas,P301L Tau amyloid fibril from rTg4510 mi,Tau,29.7800
+8WZX,atlas,Major prion protein,Prion protein,42.9400
+8X5H,atlas,Transmembrane protein 106B,TMEM106B,22.9600
+8X7B,atlas,Alpha-synuclein,Alpha-synuclein,51.8200
+8X7L,atlas,Alpha-synuclein,Alpha-synuclein,50.7300
+8X7M,atlas,Alpha-synuclein,Alpha-synuclein,51.8200
+8X7O,atlas,Alpha-synuclein,Alpha-synuclein,51.8200
+8X7P,atlas,Alpha-synuclein,Alpha-synuclein,51.8200
+8X7Q,atlas,Alpha-synuclein,Alpha-synuclein,50.9100
+8X7R,atlas,Alpha-synuclein,Alpha-synuclein,51.8200
+8XWD,atlas,Alpha-synuclein,Alpha-synuclein,50.8300
+8Y2P,atlas,Alpha-synuclein,Alpha-synuclein,48.7900
+8Y2Q,atlas,Alpha-synuclein,Alpha-synuclein,52.1200
+8YAC,atlas,Translational regulator orb2,Translational regulator orb2,9.3200
+8Z93,atlas,Receptor-interacting serine/threonine-pr,RIPK,15.0000
+8Z94,atlas,Receptor-interacting serine/threonine-pr,RIPK,9.0900
+8ZLI,converted,Alpha-synuclein,Alpha-synuclein,47.9500
+8ZLO,atlas,Alpha-synuclein,Alpha-synuclein,47.2700
+8ZLP,atlas,Alpha-synuclein,Alpha-synuclein,47.2800
+8ZMY,atlas,Alpha-synuclein,Alpha-synuclein,54.7600
+8ZWH,atlas,Alpha-synuclein,Alpha-synuclein,46.0600
+8ZWI,atlas,Alpha-synuclein,Alpha-synuclein,51.3700
+8ZWJ,atlas,Alpha-synuclein,Alpha-synuclein,45.7700
+8ZWK,atlas,Alpha-synuclein,Alpha-synuclein,47.3500
+8ZWL,atlas,Isoform Tau-F of Microtubule-associated ,Tau,39.9100
+8ZWM,atlas,Isoform Tau-F of Microtubule-associated ,Tau,37.3100
+8ZX6,atlas,Isoform Tau-F of Microtubule-associated ,Tau,36.8400
+9A8E,converted,Amyloid-beta protein 42,Amyloid-beta,35.6200
+9A8F,converted,Amyloid-beta protein 42,Amyloid-beta,35.7100
+9ATW,converted,Phenol-soluble modulin alpha 1 peptide,Phenol-soluble modulin alpha 1 peptide,20.2400
+9AXZ,converted,Isoform Tau-F of Microtubule-associated ,Tau,42.2400
+9B3A,atlas,Microtubule-associated protein tau,Tau,44.0500
+9B3C,atlas,Microtubule-associated protein tau,Tau,43.5700
+9B4L,atlas,Microtubule-associated protein tau,Tau,47.0800
+9B4M,atlas,Microtubule-associated protein tau,Tau,49.0900
+9B4N,atlas,Microtubule-associated protein tau,Tau,41.8200
+9B4O,atlas,Microtubule-associated protein tau,Tau,38.3100
+9BBL,atlas,Isoform Tau-F of Microtubule-associated ,Tau,40.2400
+9BBM,atlas,Isoform Tau-F of Microtubule-associated ,Tau,40.3200
+9BDM,atlas,Transthyretin,Transthyretin,36.8900
+9BDR,atlas,Transthyretin,Transthyretin,41.9000
+9BXI,atlas,Microtubule-associated protein tau,Tau,45.8900
+9BXO,atlas,Microtubule-associated protein tau,Tau,40.9100
+9BXQ,atlas,Microtubule-associated protein tau,Tau,40.4800
+9BXR,atlas,Microtubule-associated protein tau,Tau,35.0600
+9BYN,atlas,Transthyretin,Transthyretin,37.8000
+9BZS,atlas,Transthyretin,Transthyretin,42.1700
+9C5R,atlas,Alpha-synuclein,Alpha-synuclein,45.0000
+9CDA,atlas,Alpha-synuclein,Alpha-synuclein,46.4600
+9CGX,atlas,Isoform Fetal-tau of Microtubule-associa,Tau,42.7900
+9CGZ,atlas,Isoform Fetal-tau of Microtubule-associa,Tau,50.0000
+9CK3,atlas,Alpha-synuclein,Alpha-synuclein,47.1400
+9CKK,atlas,Alpha-synuclein,Alpha-synuclein,50.1900
+9CKL,atlas,Alpha-synuclein,Alpha-synuclein,44.2000
+9CWW,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,58.8200
+9CZI,atlas,Microtubule-associated protein tau,Tau,53.8400
+9CZL,atlas,Isoform Tau-C of Microtubule-associated ,Tau,51.3500
+9CZN,atlas,Amyloid-beta protein 42,Amyloid-beta,56.4700
+9CZP,atlas,Amyloid-beta protein 42,Amyloid-beta,46.1800
+9D21,atlas,Transthyretin,Transthyretin,37.1400
+9D23,atlas,Transthyretin,Transthyretin,38.7000
+9D24,atlas,Transthyretin,Transthyretin,34.6800
+9D27,atlas,Transthyretin,Transthyretin,28.2200
+9D2G,atlas,Transthyretin,Transthyretin,37.3900
+9D5C,atlas,Alpha-synuclein,Alpha-synuclein,28.9900
+9DME,atlas,Microtubule-associated protein tau,Tau,37.7800
+9DMY,atlas,Major prion protein,Prion protein,36.3800
+9DMZ,atlas,Major prion protein,Prion protein,35.6500
+9E8U,atlas,Alpha-synuclein,Alpha-synuclein,51.4300
+9E8V,converted,Alpha-synuclein,Alpha-synuclein,45.7700
+9E8W,converted,Alpha-synuclein,Alpha-synuclein,44.0000
+9E8X,converted,Alpha-synuclein,Alpha-synuclein,46.2200
+9E8Y,converted,Alpha-synuclein,Alpha-synuclein,44.8800
+9E9X,atlas,Alpha-synuclein,Alpha-synuclein,36.7000
+9EME,atlas,lambda 3 immunoglobulin light chain frag,Immunoglobulin light chain,34.0600
+9EOG,atlas,Microtubule-associated protein tau,Tau,37.0100
+9EOH,atlas,Isoform Tau-F of Microtubule-associated ,Tau,38.5100
+9ERM,atlas,Microtubule-associated protein tau,Tau,41.3300
+9ERN,atlas,Microtubule-associated protein tau,Tau,40.0000
+9ERO,atlas,Microtubule-associated protein tau,Tau,38.2700
+9EUU,atlas,Alpha-synuclein,Alpha-synuclein,55.5600
+9EWV,atlas,Alpha-synuclein,Alpha-synuclein,34.9000
+9FAA,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,28.3100
+9FAB,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,29.9100
+9FAC,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,28.8900
+9FH1,atlas,Amyloid-beta precursor protein,Amyloid-beta,35.8600
+9FH2,atlas,Amyloid-beta precursor protein,Amyloid-beta,23.2100
+9FH3,atlas,Amyloid-beta precursor protein,Amyloid-beta,32.8600
+9FH4,atlas,Amyloid-beta precursor protein,Amyloid-beta,30.8300
+9FH6,atlas,Microtubule-associated protein tau,Tau,39.8600
+9FNB,atlas,Transmembrane protein 106B,TMEM106B,28.5200
+9FOF,atlas,TAR DNA-binding protein 43,TDP-43,40.8300
+9FOR,atlas,TAR DNA-binding protein 43,TDP-43,35.1000
+9FYP,atlas,Alpha-synuclein,Alpha-synuclein,40.7800
+9GG0,atlas,Isoform Tau-D of Microtubule-associated ,Tau,34.8900
+9GG1,atlas,Isoform Tau-D of Microtubule-associated ,Tau,43.2200
+9GG6,atlas,Isoform Tau-F of Microtubule-associated ,Tau,38.5400
+9GKF,atlas,Isoform A1-A of Heterogeneous nuclear ri,Isoform A1-A of Heterogeneous nuclear ri,54.4700
+9GZ6,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,29.4900
+9GZP,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,40.5800
+9GZS,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,35.5700
+9GZT,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,27.8400
+9GZW,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,40.2800
+9GZX,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,33.5800
+9GZY,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,25.9000
+9H5G,atlas,Isoform Fetal-tau of Microtubule-associa,Tau,43.7500
+9H5J,atlas,Isoform Fetal-tau of Microtubule-associa,Tau,44.4400
+9HBB,atlas,Isoform Tau-F of Microtubule-associated ,Tau,45.6100
+9HC6,atlas,Alpha-synuclein,Alpha-synuclein,38.4500
+9HC7,atlas,Alpha-synuclein,Alpha-synuclein,37.0800
+9HC8,atlas,Alpha-synuclein,Alpha-synuclein,42.0500
+9HC9,atlas,Alpha-synuclein,Alpha-synuclein,38.4500
+9HCA,atlas,Alpha-synuclein,Alpha-synuclein,37.0800
+9HCB,atlas,Alpha-synuclein,Alpha-synuclein,37.9500
+9HGB,atlas,Citropin-1.3,Citropin-1.3,39.0600
+9HGL,atlas,Citropin-1.3,Citropin-1.3,31.2500
+9HGT,atlas,Citropin-1.3,Citropin-1.3,39.5800
+9HI8,atlas,Citropin-1.3,Citropin-1.3,18.7500
+9HID,atlas,Citropin-1.3,Citropin-1.3,33.3300
+9HR6,atlas,Receptor-interacting serine/threonine-pr,RIPK,58.3300
+9HX3,atlas,Transthyretin,Transthyretin,38.4900
+9HX4,atlas,Apolipoprotein A-IV,Apolipoprotein A-IV,18.8500
+9HYW,atlas,Transthyretin,Transthyretin,34.2700
+9IAH,atlas,Beta-lactoglobulin,Beta-lactoglobulin,35.2900
+9IC7,atlas,Alpha-synuclein,Alpha-synuclein,40.1200
+9IJP,atlas,Alpha-synuclein,Alpha-synuclein,47.0900
+9IYD,atlas,Superoxide dismutase [Cu-Zn],SOD1,29.1700
+9IYJ,atlas,Superoxide dismutase [Cu-Zn],SOD1,35.5900
+9J4D,atlas,Tubulin polymerization-promoting protein,Tubulin polymerization-promoting protein,33.3300
+9J4E,atlas,Tubulin polymerization-promoting protein,Tubulin polymerization-promoting protein,18.9200
+9J4F,atlas,Tubulin polymerization-promoting protein,Tubulin polymerization-promoting protein,24.0700
+9JAZ,converted,Amyloid-beta precursor protein,Amyloid-beta,38.8900
+9JB0,converted,Amyloid-beta precursor protein,Amyloid-beta,34.6000
+9JB1,converted,Amyloid-beta precursor protein,Amyloid-beta,40.6600
+9JBO,atlas,Superoxide dismutase [Cu-Zn],SOD1,32.5600
+9JBP,atlas,Superoxide dismutase [Cu-Zn],SOD1,32.9900
+9JBY,atlas,Alpha-synuclein,Alpha-synuclein,38.9800
+9JC3,atlas,Alpha-synuclein,Alpha-synuclein,45.7000
+9JC4,atlas,Alpha-synuclein,Alpha-synuclein,41.9400
+9JC5,atlas,Alpha-synuclein,Alpha-synuclein,44.8000
+9JD7,atlas,Alpha-synuclein,Alpha-synuclein,37.6000
+9JD8,atlas,Alpha-synuclein,Alpha-synuclein,42.5000
+9JDK,atlas,Alpha-synuclein,Alpha-synuclein,46.8300
+9JE2,atlas,Alpha-synuclein,Alpha-synuclein,48.9400
+9JE4,atlas,Alpha-synuclein,Alpha-synuclein,33.7700
+9JE6,atlas,Alpha-synuclein,Alpha-synuclein,45.9000
+9JE7,atlas,Alpha-synuclein,Alpha-synuclein,43.4300
+9JE8,atlas,Alpha-synuclein,Alpha-synuclein,46.1700
+9JHF,converted,Beta-lactoglobulin fibrils,Beta-lactoglobulin fibrils,31.2500
+9JHG,atlas,Beta-lactoglobulin fibrils,Beta-lactoglobulin fibrils,24.4800
+9JHH,atlas,Beta-lactoglobulin fibrils,Beta-lactoglobulin fibrils,21.8800
+9JHI,converted,Beta-lactoglobulin fibrils,Beta-lactoglobulin fibrils,27.0800
+9JI8,atlas,GLY-VAL-VAL-ALA-ALA-ALA-GLU-LYS-THR-LYS,GLY-VAL-VAL-ALA-ALA-ALA-GLU-LYS-THR-LYS,49.5400
+9JKE,atlas,Alpha-synuclein,Alpha-synuclein,41.1300
+9JST,atlas,M-alpha,M-alpha,43.2100
+9JSU,atlas,M-alpha,M-alpha,37.1200
+9JSV,atlas,M-alpha,M-alpha,45.9600
+9JSW,atlas,M-alpha,M-alpha,37.1400
+9JSX,atlas,M-alpha,M-alpha,36.4000
+9K0D,atlas,Amyloid-beta A4 protein,Amyloid-beta,42.8200
+9K0E,atlas,Amyloid-beta A4 protein,Amyloid-beta,40.2400
+9K0F,atlas,Amyloid-beta A4 protein,Amyloid-beta,44.4400
+9K23,atlas,Alpha-synuclein,Alpha-synuclein,41.1600
+9K24,atlas,Alpha-synuclein,Alpha-synuclein,39.3200
+9K8S,atlas,Ninjurin-1,Ninjurin-1,13.2600
+9K8T,atlas,Ninjurin-1,Ninjurin-1,11.4800
+9KA3,atlas,Alpha-synuclein,Alpha-synuclein,37.1600
+9KA4,atlas,Alpha-synuclein,Alpha-synuclein,41.6700
+9KAL,atlas,Alpha-synuclein,Alpha-synuclein,48.9600
+9KC2,converted,Alpha-synuclein,Alpha-synuclein,49.4500
+9KCO,converted,Alpha-synuclein,Alpha-synuclein,36.5600
+9KCP,atlas,Alpha-synuclein,Alpha-synuclein,45.9000
+9KTY,atlas,Cytotoxic granule associated RNA binding,Cytotoxic granule associated RNA binding,36.0000
+9KTZ,atlas,Cytotoxic granule associated RNA binding,Cytotoxic granule associated RNA binding,12.5000
+9KZB,atlas,Major ampullate spidroin 1,Major ampullate spidroin 1,51.3300
+9KZO,atlas,silk-G6V,silk-G6V,47.2500
+9L2S,atlas,silk-G6V,silk-G6V,44.2600
+9LI1,atlas,Superoxide dismutase [Cu-Zn],SOD1,33.7500
+9LIV,converted,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,36.9300
+9LIW,converted,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,39.5400
+9LIX,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,43.8200
+9LIY,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,37.5000
+9LJ0,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,32.2700
+9LJA,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,35.2900
+9LJB,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,36.3300
+9LJC,atlas,Monoclonal immunoglobulin light chains (,Immunoglobulin light chain,32.0800
+9LON,atlas,Alpha-synuclein,Alpha-synuclein,44.4400
+9M5K,atlas,Alpha-synuclein,Alpha-synuclein,46.7400
+9M5L,atlas,Alpha-synuclein,Alpha-synuclein,41.0000
+9M5P,atlas,Amyloid-beta protein 40,Amyloid-beta,46.9700
+9M5Q,converted,Amyloid-beta protein 40,Amyloid-beta,46.9100
+9M5R,converted,Amyloid-beta protein 40,Amyloid-beta,32.2500
+9NNN,atlas,Transthyretin,Transthyretin,37.8000
+9NON,atlas,Leukocyte cell-derived chemotaxin-2,Leukocyte cell-derived chemotaxin-2,45.4100
+9O4B,converted,Alpha-synuclein,Alpha-synuclein,50.1200
+9O8E,atlas,Isoform Tau-F of Microtubule-associated ,Tau,25.1400
+9O8H,atlas,Isoform Tau-F of Microtubule-associated ,Tau,31.7100
+9OBP,atlas,Alpha-synuclein,Alpha-synuclein,45.2900
+9OKA,atlas,Immunoglobulin l6 light-chain AL-224L,Immunoglobulin l6 light-chain AL-224L,25.7500
+9OYO,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,50.8200
+9OYQ,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,49.1800
+9OYR,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,69.1900
+9OYS,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,44.7900
+9OYT,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,38.2400
+9OYW,atlas,Coiled-coil-helix-coiled-coil-helix doma,CHCHD10/CHCHD2,64.8100
+9PGO,atlas,Microtubule-associated protein tau,Tau,51.6900
+9PVY,atlas,Apolipoprotein A-I,Apolipoprotein A-I,33.8300
+9PVZ,atlas,Apolipoprotein A-I,Apolipoprotein A-I,35.3300
+9PW3,atlas,Apolipoprotein A-I,Apolipoprotein A-I,31.0300
+9QLU,atlas,17kDa alpha-amylase/trypsin inhibitor 2,17kDa alpha-amylase/trypsin inhibitor 2,38.1800
+9QYL,atlas,Alpha-synuclein,Alpha-synuclein,56.1900
+9QYN,atlas,Alpha-synuclein,Alpha-synuclein,56.7200
+9R2F,atlas,Isoform Fetal-tau of Microtubule-associa,Tau,40.5100
+9R2H,atlas,Isoform Tau-D of Microtubule-associated ,Tau,37.5400
+9R4Z,atlas,Serum amyloid A-2 protein,Serum amyloid A,32.9700
+9RAW,atlas,Amyloid-beta A4 protein,Amyloid-beta,27.0000
+9RAX,atlas,Amyloid-beta A4 protein,Amyloid-beta,36.0000
+9RB3,atlas,Alpha-synuclein,Alpha-synuclein,37.0700
+9RB6,atlas,Alpha-synuclein,Alpha-synuclein,27.4200
+9RB7,atlas,Alpha-synuclein,Alpha-synuclein,32.8300
+9RB8,atlas,Alpha-synuclein,Alpha-synuclein,40.6800
+9RB9,atlas,Alpha-synuclein,Alpha-synuclein,36.8200
+9RBA,atlas,Alpha-synuclein,Alpha-synuclein,36.8200
+9RBB,atlas,Alpha-synuclein,Alpha-synuclein,44.0400
+9RBD,atlas,Natriuretic peptides A,Natriuretic peptides A,40.8300
+9RBW,atlas,Atrial natriuretic peptide,Atrial natriuretic peptide,29.5100
+9RIV,atlas,Amyloid-beta protein 40,Amyloid-beta,45.2500
+9RIW,atlas,Amyloid-beta protein 40,Amyloid-beta,42.3100
+9RZF,atlas,Alpha-synuclein,Alpha-synuclein,46.9900
+9S2B,atlas,Microtubule-associated protein tau,Tau,54.5500
+9SHS,atlas,Isoform Tau-D of Microtubule-associated ,Tau,34.8700
+9THM,atlas,TATA-binding protein-associated factor 2,TAF15,32.3700
+9THN,atlas,TATA-binding protein-associated factor 2,TAF15,37.7500
+9THP,atlas,TATA-binding protein-associated factor 2,TAF15,39.0200
+9TKE,atlas,TATA-binding protein-associated factor 2,TAF15,37.8800
+9TKF,atlas,TATA-binding protein-associated factor 2,TAF15,43.3900
+9TKG,atlas,TATA-binding protein-associated factor 2,TAF15,39.7600
+9TKH,atlas,TATA-binding protein-associated factor 2,TAF15,36.0800
+9TKI,atlas,TATA-binding protein-associated factor 2,TAF15,36.8600
+9TKJ,atlas,TATA-binding protein-associated factor 2,TAF15,42.2900
+9TKK,atlas,TATA-binding protein-associated factor 2,TAF15,40.1900
+9TKL,atlas,TATA-binding protein-associated factor 2,TAF15,35.6000
+9TKZ,atlas,TATA-binding protein-associated factor 2,TAF15,36.3200
+9TL2,atlas,TATA-binding protein-associated factor 2,TAF15,33.0700
+9TPT,atlas,Alpha-synuclein,Alpha-synuclein,27.0000
+9TZX,atlas,Isoform Tau-F of Microtubule-associated ,Tau,36.0600
+9U02,atlas,Lactadherin,Lactadherin,40.4000
+9U4L,atlas,&alpha;A-crystallin,&alpha;A-crystallin,16.1800
+9U4U,converted,Functional amyloid subunit FapC,Functional amyloid subunit FapC,35.5600
+9ULZ,atlas,Islet amyloid polypeptide,Islet amyloid polypeptide,34.2600
+9UMH,converted,Amyloid-beta protein 40,Amyloid-beta,39.5100
+9V45,atlas,Glycinin G4,Glycinin G4,18.5200
+9V4F,atlas,Glycinin G4,Glycinin G4,28.0800
+9V91,atlas,IG c956_light_IGLV1-44_IGLJ3,IG c956_light_IGLV1-44_IGLJ3,26.0400
+9WAO,atlas,Amyloid-beta protein 42,Amyloid-beta,40.8600
+9WAP,atlas,Amyloid-beta protein 42,Amyloid-beta,43.0100
+9X45,atlas,IG c956_light_IGLV1-44_IGLJ3,IG c956_light_IGLV1-44_IGLJ3,25.0000
+9XBK,atlas,Eukaryotic peptide chain release factor ,eRF3/GSPT1,31.6300
+9XBL,atlas,Eukaryotic peptide chain release factor ,eRF3/GSPT1,29.6400
+9XBM,atlas,Eukaryotic peptide chain release factor ,eRF3/GSPT1,38.4600
+9XBN,atlas,Eukaryotic peptide chain release factor ,eRF3/GSPT1,33.3300
+9XBO,atlas,Eukaryotic peptide chain release factor ,eRF3/GSPT1,30.6500
+9XBP,atlas,Eukaryotic peptide chain release factor ,eRF3/GSPT1,30.7100
+9Y0S,atlas,Alpha-synuclein,Alpha-synuclein,52.7800
+9ZLD,atlas,Transthyretin,Transthyretin,34.2900

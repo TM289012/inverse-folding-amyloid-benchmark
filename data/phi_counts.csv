@@ -1,0 +1,242 @@
+pdb,model,protein,sampling_stratum,posG,posGhits,posOther,posOtherHits,negG,negGhits,negOther,negOtherHits
+10XU,ESM-IF,Alpha-synuclein,a-syn,6,5,0,0,4,4,53,6
+2BEG,ESM-IF,Amyloid-beta,Abeta,0,0,3,1,5,0,17,1
+2E8D,ESM-IF,Beta-2-microglobulin,b2m,1,1,6,0,0,0,14,1
+2NNT,ESM-IF,Transcription elongation regulator 1,other,1,1,0,0,1,1,28,2
+6DSO,ESM-IF,Serum amyloid A,SAA,3,3,10,2,7,4,48,5
+6GK3,ESM-IF,Beta-2-microglobulin,b2m,1,1,7,0,1,1,54,10
+6MST,ESM-IF,Serum amyloid A,SAA,3,3,6,0,4,4,40,10
+6N37,ESM-IF,TDP-43,TDP43,1,1,1,0,2,1,31,6
+6QJH,ESM-IF,Tau,Tau,4,1,2,0,3,2,49,9
+6SDZ,ESM-IF,Transthyretin,TTR,4,3,11,1,0,0,75,18
+6SHS,ESM-IF,Amyloid-beta,Abeta,2,2,0,0,4,0,33,4
+6SST,ESM-IF,Alpha-synuclein,a-syn,2,1,6,1,8,4,55,24
+6UFR,ESM-IF,Alpha-synuclein,a-syn,3,2,2,1,6,5,51,13
+6UUR,ESM-IF,Prion protein,Prion,1,1,2,0,7,6,29,8
+6W0O,ESM-IF,Amyloid-beta,Abeta,1,0,3,0,4,3,22,3
+6XFM,ESM-IF,FUS,other,0,0,4,1,6,4,28,6
+6Z1I,ESM-IF,"lambda 3 light chain fragment, residues ",IgLC,5,5,4,0,2,2,68,18
+6ZCF,ESM-IF,Serum amyloid A,SAA,2,2,3,0,3,2,28,7
+7BX7,ESM-IF,hnRNP,hnRNP,5,5,3,0,10,6,26,1
+7DA4,ESM-IF,RIPK,RIPK,1,1,3,1,1,0,16,4
+7DAC,ESM-IF,RIPK,RIPK,1,0,0,0,1,0,26,11
+7DWV,ESM-IF,Prion protein,Prion,1,1,2,0,0,0,39,1
+7KWZ,ESM-IF,TDP-43,TDP43,14,11,5,1,23,15,96,17
+7LNA,ESM-IF,Prion protein,Prion,3,1,13,2,5,5,107,26
+7OVT,ESM-IF,Serum amyloid A,SAA,3,3,10,2,7,2,48,15
+7P66,ESM-IF,Tau,Tau,5,5,6,2,9,8,87,23
+7Q3U,ESM-IF,TDP-43,TDP43,5,5,6,1,14,9,45,7
+7Q4B,ESM-IF,Amyloid-beta,Abeta,2,2,2,0,3,2,26,14
+7QJX,ESM-IF,Tau,Tau,4,4,1,0,5,3,64,16
+7QL2,ESM-IF,Tau,Tau,1,1,0,0,4,2,44,13
+7QVF,ESM-IF,TMEM106B,TMEM106B,1,1,11,2,4,2,118,29
+7QWM,ESM-IF,TMEM106B,TMEM106B,3,3,9,3,2,1,120,29
+7TMC,ESM-IF,TMEM106B,TMEM106B,3,2,7,0,2,2,122,17
+7U12,ESM-IF,TMEM106B,TMEM106B,1,1,10,2,4,2,119,19
+7U13,ESM-IF,TMEM106B,TMEM106B,1,1,10,1,4,2,119,20
+7U14,ESM-IF,TMEM106B,TMEM106B,1,1,10,2,4,2,119,21
+7U17,ESM-IF,TMEM106B,TMEM106B,2,2,16,3,3,1,113,18
+7UAK,ESM-IF,Alpha-synuclein,a-syn,5,5,3,0,4,4,49,9
+7UMQ,ESM-IF,Prion protein,Prion,5,4,3,1,10,6,43,8
+7UN5,ESM-IF,Prion protein,Prion,8,8,0,0,7,6,46,13
+7VZF,ESM-IF,SOD1,SOD1,11,11,9,0,8,7,91,13
+7Z40,ESM-IF,Transthyretin,other,4,3,9,1,0,0,77,19
+7ZH7,ESM-IF,Serum amyloid A,SAA,3,2,7,1,5,4,60,10
+7ZIR,ESM-IF,hnRNP,hnRNP,3,3,3,1,10,8,34,12
+7ZJ2,ESM-IF,Isoform A1-A of Heterogeneous nuclear ri,hnRNP,6,6,2,1,9,3,27,3
+7ZKY,ESM-IF,Amyloid protein A,SAA,4,4,8,0,3,1,52,8
+8A7O,ESM-IF,Beta-2-microglobulin,b2m,2,2,6,2,1,1,78,20
+8A7P,ESM-IF,Beta-2-microglobulin,b2m,2,2,8,0,1,1,75,20
+8A7Q,ESM-IF,Beta-2-microglobulin,b2m,1,1,5,0,1,1,56,23
+8A7T,ESM-IF,Beta-2-microglobulin,b2m,2,2,6,2,1,1,75,24
+8ADV,ESM-IF,Alpha-synuclein,a-syn,7,7,7,2,7,6,77,26
+8AWT,ESM-IF,Islet amyloid polypeptide,IAPP,0,0,1,0,3,2,21,7
+8AZ0,ESM-IF,Islet amyloid polypeptide,IAPP,0,0,2,0,3,2,22,8
+8CG3,ESM-IF,TDP-43,TDP43,13,11,6,2,11,7,58,21
+8CGG,ESM-IF,TDP-43,TDP43,10,10,8,2,10,8,51,12
+8CGH,ESM-IF,TDP-43,TDP43,10,8,7,3,10,8,52,12
+8CPE,ESM-IF,Immunoglobulin lambda light chain,IgLC,0,0,4,0,7,2,64,10
+8DU2,ESM-IF,hnRNP,hnRNP,8,8,2,1,10,7,33,10
+8DUW,ESM-IF,hnRNP,hnRNP,8,8,2,1,10,7,33,13
+8E7D,ESM-IF,Transthyretin,TTR,0,0,6,0,4,4,78,23
+8E7H,ESM-IF,Transthyretin,TTR,4,4,8,2,0,0,76,25
+8EFU,ESM-IF,Prion protein,Prion,2,2,11,3,7,7,112,24
+8EZD,ESM-IF,Amyloid-beta,Abeta,5,3,5,1,0,0,20,2
+8EZE,ESM-IF,Amyloid-beta,Abeta,3,2,7,1,3,1,28,3
+8G9R,ESM-IF,Transthyretin,TTR,4,4,8,1,0,0,77,16
+8H04,ESM-IF,Alpha-synuclein,a-syn,4,4,4,0,5,3,49,11
+8HZC,ESM-IF,Alpha-synuclein,a-syn,5,5,3,0,5,5,60,19
+8IB0,ESM-IF,RIPK,RIPK,2,0,2,1,1,1,18,5
+8IHU,ESM-IF,SOD1,SOD1,3,3,5,1,7,7,56,11
+8IHV,ESM-IF,SOD1,SOD1,3,3,5,0,7,5,53,7
+8KEW,ESM-IF,Amyloid-beta,Abeta,2,2,2,0,3,2,26,11
+8KF1,ESM-IF,Amyloid-beta,Abeta,2,2,2,0,3,2,26,13
+8OL6,ESM-IF,Amyloid-beta,Abeta,0,0,2,0,5,5,23,7
+8ONS,ESM-IF,TAF15,TAF15,4,4,5,1,14,10,69,27
+8OQ5,ESM-IF,Apolipoprotein A-II,ApoA,1,1,8,1,1,1,57,8
+8ORF,ESM-IF,Tau,Tau,2,2,7,1,11,7,80,28
+8OTE,ESM-IF,TMEM106B,TMEM106B,1,1,11,3,4,2,118,23
+8PKE,ESM-IF,Transthyretin,TTR,3,3,9,2,1,0,77,17
+8Q2J,ESM-IF,Tau,Tau,2,2,3,0,8,6,63,23
+8Q2L,ESM-IF,Tau,Tau,4,4,1,0,5,3,61,18
+8Q97,ESM-IF,Tau,Tau,3,3,3,1,6,4,58,13
+8Q9I,ESM-IF,Tau,Tau,4,4,3,1,5,4,60,30
+8QJJ,ESM-IF,Tau,Tau,3,3,3,1,6,5,62,17
+8R47,ESM-IF,Immunoglobulin light chain,IgLC,4,4,2,0,7,3,68,19
+8SPA,ESM-IF,Cytoplasmic polyadenylation element-bind,other,1,1,0,0,5,5,42,13
+8X5H,ESM-IF,TMEM106B,TMEM106B,2,1,11,2,3,1,118,21
+8Z93,ESM-IF,RIPK,RIPK,1,1,2,0,2,0,14,2
+8Z94,ESM-IF,RIPK,RIPK,1,1,3,2,1,0,16,2
+8ZWH,ESM-IF,Alpha-synuclein,a-syn,4,4,1,0,4,2,45,20
+9CWW,ESM-IF,CHCHD10/CHCHD2,other,2,2,1,1,5,3,25,12
+9D21,ESM-IF,Transthyretin,TTR,2,2,10,3,2,1,75,21
+9D24,ESM-IF,Transthyretin,TTR,3,2,11,2,1,1,77,24
+9D2G,ESM-IF,Transthyretin,TTR,2,1,11,2,2,2,75,22
+9DMY,ESM-IF,Prion protein,Prion,4,4,15,4,8,7,110,33
+9DMZ,ESM-IF,Prion protein,Prion,4,4,15,4,8,7,110,31
+9EME,ESM-IF,Immunoglobulin light chain,IgLC,3,3,7,0,7,4,73,15
+9FAA,ESM-IF,Immunoglobulin light chain,IgLC,4,2,5,0,10,6,98,17
+9FAB,ESM-IF,Immunoglobulin light chain,IgLC,4,3,5,0,10,8,97,25
+9HR6,ESM-IF,RIPK,RIPK,2,2,2,1,2,0,17,10
+9IYD,ESM-IF,SOD1,SOD1,3,3,1,0,7,5,60,14
+9IYJ,ESM-IF,SOD1,SOD1,3,3,2,0,6,4,47,8
+9JBO,ESM-IF,SOD1,SOD1,9,9,8,2,4,3,63,11
+9LI1,ESM-IF,SOD1,SOD1,7,7,8,1,3,2,60,12
+9LIX,ESM-IF,Immunoglobulin light chain,IgLC,2,2,4,2,10,10,71,18
+9LJ0,ESM-IF,Immunoglobulin light chain,IgLC,4,4,9,1,5,4,75,18
+9LJB,ESM-IF,Immunoglobulin light chain,IgLC,6,6,8,1,7,5,79,24
+9OKA,ESM-IF,Immunoglobulin l6 light-chain AL-224L,IgLC,0,0,4,0,5,3,76,14
+9QLU,ESM-IF,17kDa alpha-amylase/trypsin inhibitor 2,other,6,6,2,0,3,3,54,19
+9THM,ESM-IF,TAF15,TAF15,7,6,2,0,8,7,78,27
+9THN,ESM-IF,TAF15,TAF15,8,7,4,1,8,7,68,26
+9THP,ESM-IF,TAF15,TAF15,6,6,7,1,10,8,64,25
+9TKE,ESM-IF,TAF15,TAF15,9,9,6,1,6,5,63,23
+9TKG,ESM-IF,TAF15,TAF15,6,6,7,6,7,6,61,28
+9TKI,ESM-IF,TAF15,TAF15,7,4,7,2,13,8,69,25
+9TKJ,ESM-IF,TAF15,TAF15,4,4,3,0,14,10,72,36
+9TKK,ESM-IF,TAF15,TAF15,4,3,5,0,10,9,59,24
+9TKZ,ESM-IF,TAF15,TAF15,9,8,3,0,10,8,72,26
+10XU,ProteinMPNN,Alpha-synuclein,a-syn,6,6,0,0,4,4,53,19
+2BEG,ProteinMPNN,Amyloid-beta,Abeta,0,0,3,1,5,0,17,3
+2E8D,ProteinMPNN,Beta-2-microglobulin,b2m,1,1,6,0,0,0,14,0
+2MPZ,ProteinMPNN,Amyloid-beta,Abeta,3,3,0,0,2,1,20,8
+2NNT,ProteinMPNN,Transcription elongation regulator 1,other,1,1,0,0,1,1,28,1
+6DSO,ProteinMPNN,Serum amyloid A,SAA,3,3,10,4,7,6,48,14
+6GK3,ProteinMPNN,Beta-2-microglobulin,b2m,1,1,7,1,1,1,54,9
+6MST,ProteinMPNN,Serum amyloid A,SAA,3,3,6,1,4,4,40,14
+6N37,ProteinMPNN,TDP-43,TDP43,1,1,1,1,2,1,31,4
+6QJH,ProteinMPNN,Tau,Tau,4,2,2,0,3,2,49,11
+6SHS,ProteinMPNN,Amyloid-beta,Abeta,2,2,0,0,4,2,33,4
+6UFR,ProteinMPNN,Alpha-synuclein,a-syn,3,3,2,1,6,5,51,21
+6UUR,ProteinMPNN,Prion protein,Prion,1,1,2,0,7,6,29,15
+6ZCF,ProteinMPNN,Serum amyloid A,SAA,2,2,3,0,3,2,28,10
+6ZCG,ProteinMPNN,Serum amyloid A,SAA,2,2,3,1,3,3,28,8
+6ZCH,ProteinMPNN,Serum amyloid A,SAA,1,1,10,3,9,6,48,8
+7BX7,ProteinMPNN,hnRNP,hnRNP,5,5,3,1,10,8,26,6
+7DA4,ProteinMPNN,RIPK,RIPK,1,1,3,0,1,0,16,2
+7DAC,ProteinMPNN,RIPK,RIPK,1,1,0,0,1,0,26,7
+7DWV,ProteinMPNN,Prion protein,Prion,1,1,2,0,0,0,39,3
+7KWZ,ProteinMPNN,TDP-43,TDP43,14,14,5,2,23,17,96,39
+7OVT,ProteinMPNN,Serum amyloid A,SAA,3,3,10,3,7,2,48,15
+7P66,ProteinMPNN,Tau,Tau,5,5,6,3,9,8,87,34
+7Q3U,ProteinMPNN,TDP-43,TDP43,5,5,6,2,14,11,45,9
+7Q4B,ProteinMPNN,Amyloid-beta,Abeta,2,2,2,0,3,2,26,10
+7Q66,ProteinMPNN,Nup98,other,2,2,2,0,4,2,28,7
+7QJX,ProteinMPNN,Tau,Tau,4,4,1,0,5,4,64,19
+7QL2,ProteinMPNN,Tau,Tau,1,1,0,0,4,3,44,20
+7QVF,ProteinMPNN,TMEM106B,TMEM106B,1,1,11,1,4,4,118,33
+7QWM,ProteinMPNN,TMEM106B,TMEM106B,3,3,9,2,2,2,120,29
+7RL4,ProteinMPNN,Prion protein,Prion,2,2,1,1,5,5,25,7
+7SAS,ProteinMPNN,TMEM106B,TMEM106B,2,2,8,2,3,3,121,19
+7TMC,ProteinMPNN,TMEM106B,TMEM106B,3,3,7,0,2,2,122,30
+7U12,ProteinMPNN,TMEM106B,TMEM106B,1,1,10,4,4,4,119,25
+7U13,ProteinMPNN,TMEM106B,TMEM106B,1,1,10,2,4,4,119,28
+7U14,ProteinMPNN,TMEM106B,TMEM106B,1,1,10,3,4,4,119,26
+7U17,ProteinMPNN,TMEM106B,TMEM106B,2,2,16,2,3,3,113,11
+7UAK,ProteinMPNN,Alpha-synuclein,a-syn,5,5,3,1,4,3,49,16
+7UMQ,ProteinMPNN,Prion protein,Prion,5,5,3,0,10,8,43,13
+7UN5,ProteinMPNN,Prion protein,Prion,8,8,0,0,7,4,46,10
+7XM8,ProteinMPNN,Glucagon,other,0,0,1,0,1,0,26,3
+7YAT,ProteinMPNN,Prion protein,Prion,2,2,3,1,4,4,15,8
+7YL0,ProteinMPNN,Islet amyloid polypeptide,IAPP,2,2,1,0,0,0,32,1
+7YL7,ProteinMPNN,Islet amyloid polypeptide,IAPP,1,1,1,0,1,1,32,8
+7ZH7,ProteinMPNN,Serum amyloid A,SAA,3,3,7,1,5,5,60,14
+7ZIR,ProteinMPNN,hnRNP,hnRNP,3,3,3,0,10,5,34,8
+7ZJ2,ProteinMPNN,Isoform A1-A of Heterogeneous nuclear ri,hnRNP,6,6,2,0,9,6,27,8
+7ZKY,ProteinMPNN,Amyloid protein A,SAA,0,0,5,0,4,1,29,5
+8A7O,ProteinMPNN,Beta-2-microglobulin,b2m,2,2,6,2,1,1,78,21
+8A7P,ProteinMPNN,Beta-2-microglobulin,b2m,2,1,8,2,1,0,75,25
+8A7Q,ProteinMPNN,Beta-2-microglobulin,b2m,1,1,5,0,1,1,56,22
+8A7T,ProteinMPNN,Beta-2-microglobulin,b2m,2,2,6,2,1,0,75,26
+8ADV,ProteinMPNN,Alpha-synuclein,a-syn,7,7,7,4,7,4,77,32
+8AWT,ProteinMPNN,Islet amyloid polypeptide,IAPP,0,0,1,0,3,3,21,5
+8AZ0,ProteinMPNN,Islet amyloid polypeptide,IAPP,0,0,2,1,3,3,22,6
+8AZ3,ProteinMPNN,Islet amyloid polypeptide,IAPP,2,2,2,1,1,1,21,9
+8AZ5,ProteinMPNN,Islet amyloid polypeptide,IAPP,2,2,2,1,1,1,21,12
+8CG3,ProteinMPNN,TDP-43,TDP43,13,12,6,3,11,7,58,23
+8CGG,ProteinMPNN,TDP-43,TDP43,10,10,8,2,10,8,51,15
+8CGH,ProteinMPNN,TDP-43,TDP43,10,10,7,2,10,7,52,11
+8DU2,ProteinMPNN,hnRNP,hnRNP,8,8,2,1,10,9,33,10
+8DUW,ProteinMPNN,hnRNP,hnRNP,8,8,2,1,10,9,33,12
+8EC7,ProteinMPNN,hnRNP,hnRNP,8,8,2,0,10,10,33,8
+8EFU,ProteinMPNN,Prion protein,Prion,2,2,11,2,7,5,112,29
+8EZD,ProteinMPNN,Amyloid-beta,Abeta,5,5,5,1,0,0,20,3
+8EZE,ProteinMPNN,Amyloid-beta,Abeta,3,3,7,0,3,1,28,8
+8H04,ProteinMPNN,Alpha-synuclein,a-syn,4,4,4,0,5,3,49,17
+8IB0,ProteinMPNN,RIPK,RIPK,2,2,2,1,1,1,18,5
+8IHU,ProteinMPNN,SOD1,SOD1,3,3,5,1,7,4,56,10
+8IHV,ProteinMPNN,SOD1,SOD1,3,3,5,0,7,5,53,9
+8KEW,ProteinMPNN,Amyloid-beta,Abeta,2,2,2,0,3,2,26,13
+8KF1,ProteinMPNN,Amyloid-beta,Abeta,2,2,2,0,3,2,26,11
+8OL6,ProteinMPNN,Amyloid-beta,Abeta,0,0,2,1,5,5,23,5
+8ONS,ProteinMPNN,TAF15,TAF15,4,4,5,1,14,9,69,26
+8OQ5,ProteinMPNN,Apolipoprotein A-II,ApoA,1,1,8,1,1,0,57,13
+8ORF,ProteinMPNN,Tau,Tau,2,2,7,1,11,8,80,28
+8OTE,ProteinMPNN,TMEM106B,TMEM106B,1,1,11,3,4,3,118,20
+8Q2J,ProteinMPNN,Tau,Tau,2,2,3,1,8,6,63,20
+8Q2L,ProteinMPNN,Tau,Tau,4,4,1,0,5,3,61,23
+8Q97,ProteinMPNN,Tau,Tau,3,3,3,1,6,5,58,15
+8Q9I,ProteinMPNN,Tau,Tau,4,4,3,1,5,4,60,20
+8QJJ,ProteinMPNN,Tau,Tau,3,3,3,1,6,5,62,17
+8QX9,ProteinMPNN,TDP-43,TDP43,1,1,0,0,6,6,37,4
+8QXA,ProteinMPNN,TDP-43,TDP43,1,1,0,0,6,5,37,8
+8QXB,ProteinMPNN,TDP-43,TDP43,0,0,0,0,7,7,37,4
+8R1S,ProteinMPNN,Islet amyloid polypeptide,IAPP,0,0,1,0,2,2,14,4
+8R4A,ProteinMPNN,Lysozyme C,Lysozyme,5,4,12,0,7,7,105,26
+8SPA,ProteinMPNN,Cytoplasmic polyadenylation element-bind,other,1,1,0,0,5,5,42,13
+8X5H,ProteinMPNN,TMEM106B,TMEM106B,2,2,11,2,3,3,118,27
+8Z93,ProteinMPNN,RIPK,RIPK,1,1,2,0,2,2,14,0
+8Z94,ProteinMPNN,RIPK,RIPK,1,1,3,0,1,0,16,3
+8ZWH,ProteinMPNN,Alpha-synuclein,a-syn,4,4,1,0,4,3,45,20
+9CWW,ProteinMPNN,CHCHD10/CHCHD2,other,2,2,1,1,5,4,25,12
+9DMY,ProteinMPNN,Prion protein,Prion,4,4,15,5,8,5,110,36
+9DMZ,ProteinMPNN,Prion protein,Prion,4,4,15,5,8,6,110,35
+9FAA,ProteinMPNN,Immunoglobulin light chain,IgLC,4,4,5,0,10,7,98,26
+9FAB,ProteinMPNN,Immunoglobulin light chain,IgLC,4,3,5,0,10,7,97,22
+9FOF,ProteinMPNN,TDP-43,TDP43,8,8,2,0,8,5,45,11
+9GKF,ProteinMPNN,Isoform A1-A of Heterogeneous nuclear ri,hnRNP,9,9,4,1,10,8,33,9
+9GZT,ProteinMPNN,Islet amyloid polypeptide,IAPP,1,1,1,0,1,1,21,6
+9GZX,ProteinMPNN,Islet amyloid polypeptide,IAPP,1,1,2,1,1,1,23,9
+9HGL,ProteinMPNN,Citropin-1.3,other,0,0,2,1,2,2,11,3
+9HR6,ProteinMPNN,RIPK,RIPK,2,2,2,1,2,1,17,11
+9HX4,ProteinMPNN,Apolipoprotein A-IV,ApoA,0,0,7,1,2,2,51,11
+9IYD,ProteinMPNN,SOD1,SOD1,3,3,1,0,7,5,60,14
+9IYJ,ProteinMPNN,SOD1,SOD1,3,3,2,0,6,4,47,7
+9JBP,ProteinMPNN,SOD1,SOD1,1,1,2,1,6,6,31,3
+9JD8,ProteinMPNN,Alpha-synuclein,a-syn,6,6,3,0,2,2,51,15
+9LJ0,ProteinMPNN,Immunoglobulin light chain,IgLC,4,4,9,1,5,4,75,26
+9LJB,ProteinMPNN,Immunoglobulin light chain,IgLC,6,6,8,2,7,4,79,25
+9OYO,ProteinMPNN,CHCHD10/CHCHD2,other,1,1,0,0,6,6,26,8
+9PVY,ProteinMPNN,Apolipoprotein A-I,ApoA,3,3,6,1,1,1,49,16
+9PVZ,ProteinMPNN,Apolipoprotein A-I,ApoA,3,3,6,1,1,0,49,13
+9PW3,ProteinMPNN,Apolipoprotein A-I,ApoA,2,2,6,1,2,1,47,16
+9QLU,ProteinMPNN,17kDa alpha-amylase/trypsin inhibitor 2,other,6,6,2,0,3,3,54,16
+9R4Z,ProteinMPNN,Serum amyloid A,SAA,3,3,9,3,7,5,49,14
+9THN,ProteinMPNN,TAF15,TAF15,8,6,4,0,8,7,68,19
+9THP,ProteinMPNN,TAF15,TAF15,6,5,7,1,10,8,64,19
+9TKE,ProteinMPNN,TAF15,TAF15,9,9,6,1,6,5,63,15
+9TKG,ProteinMPNN,TAF15,TAF15,6,6,7,1,7,6,61,18
+9TKI,ProteinMPNN,TAF15,TAF15,7,7,7,2,13,9,69,18
+9TKJ,ProteinMPNN,TAF15,TAF15,4,4,3,0,14,11,72,25
+9TKK,ProteinMPNN,TAF15,TAF15,4,4,5,0,10,7,59,24
+9TKZ,ProteinMPNN,TAF15,TAF15,9,9,3,1,10,9,72,15
